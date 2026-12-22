@@ -3,7 +3,7 @@
 `## 1. Installation
 
 ```bash
-git clone [https://github.com/AdvinRohan/vuln_hunter.git](https://github.com/AdvinRohan/vuln_hunter.git)
+git clone https://github.com/AdvinRohan/vuln_hunter.git
 cd vuln_hunter
 python3 -m venv .venv
 source .venv/bin/activate
